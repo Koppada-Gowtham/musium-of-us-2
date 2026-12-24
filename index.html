@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<link rel="icon" href="data:,">
+<title>Museum of Us</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<div class="hud" id="titleTag">Museum of Us</div>
+<div class="hud" id="objective"></div>
+<div class="hud" id="progress"></div>
+<button class="hud" id="prompt"></button>
+<div class="hud" id="joy"><div id="joyKnob"></div></div>
+<button class="hud" id="interactBtn">Enter</button>
+<div class="hud" id="hint">W A S D / arrows to walk &nbsp;·&nbsp; drag to look &nbsp;·&nbsp; E to interact</div>
+<div id="glow"></div><div id="fade"></div>
+<div class="overlay" id="startCard">
+  <h1>Museum of Us</h1>
+  <p>A house full of memories is waiting for you, Budda.</p>
+  <div class="castRow">
+    <img src="assets/characters/girl-face.png" alt="Tanu">
+    <span>&#10084;</span>
+    <img src="assets/characters/boy-face.png" alt="Gowtham">
+  </div>
+  <button class="bigBtn" id="startBtn">Begin the walk</button>
+</div>
+<div class="overlay" id="passCard">
+  <div class="card">
+    <h2>The door of her room</h2>
+    <p>He stands with a gorintaku cone in his hand, smiling.<br>One word opens this door.</p>
+    <input id="passInput" type="text" autocomplete="off" autocapitalize="none" placeholder="password">
+    <div id="passMsg"></div>
+    <div id="chances"></div>
+    <button class="bigBtn" id="passBtn" style="margin-top:14px">Open</button>
+  </div>
+</div>
+<div class="overlay" id="palmCard">
+  <div id="palm"><div id="palmWord">budda</div></div>
+  <p style="text-shadow:0 1px 10px #000;font-style:italic;font-size:18px">written on her palm, in henna</p>
+</div>
+<div class="overlay" id="watchCard">
+  <svg width="210" height="210" viewBox="0 0 200 200">
+    <circle cx="100" cy="100" r="92" fill="#fdf6e9" stroke="#b98a3e" stroke-width="7"/>
+    <g stroke="#5a4020" stroke-width="3">
+      <line x1="100" y1="16" x2="100" y2="30"/><line x1="184" y1="100" x2="170" y2="100"/>
+      <line x1="100" y1="184" x2="100" y2="170"/><line x1="16" y1="100" x2="30" y2="100"/>
+      <line x1="142" y1="27" x2="135" y2="39"/><line x1="173" y1="58" x2="161" y2="65"/>
+      <line x1="173" y1="142" x2="161" y2="135"/><line x1="142" y1="173" x2="135" y2="161"/>
+      <line x1="58" y1="173" x2="65" y2="161"/><line x1="27" y1="142" x2="39" y2="135"/>
+      <line x1="27" y1="58" x2="39" y2="65"/><line x1="58" y1="27" x2="65" y2="39"/>
+    </g>
+    <line x1="100" y1="100" x2="138" y2="122" stroke="#3a2410" stroke-width="8" stroke-linecap="round"/>
+    <line x1="100" y1="100" x2="100" y2="34" stroke="#3a2410" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="100" cy="100" r="7" fill="#b98a3e"/>
+  </svg>
+  <p style="font-style:italic;font-size:20px;text-shadow:0 1px 10px #000">5:00 PM — time is up</p>
+</div>
+<div class="overlay" id="videoWrap">
+  <div id="videoStage">
+    <div id="videoTitle"></div>
+    <video id="vid" playsinline controls preload="none"></video>
+    <button class="exitBtn" id="exitBelow">EXIT</button>
+    <button class="exitBtn" id="exitRight">EXIT</button>
+  </div>
+</div>
+<div class="overlay" id="endCard">
+  <h1>Museum of Us</h1>
+  <p>Every frame still holds you.<br>One year of us — and the black frame is only<br>where the next memory begins.</p>
+  <p style="color:var(--gold);font-style:italic">— for Budda Bangaram, always</p>
+  <button class="bigBtn" id="againBtn">Walk it again</button>
+</div>
+<div id="err"></div>
+<script src="js/vendor/three.min.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
